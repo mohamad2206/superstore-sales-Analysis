@@ -1,4 +1,5 @@
 # Superstore Sales Analysis (Excel)
+![Dashboard](dashboard.png)
 
 ## Problem Statement
 Kaunse region, sub-category aur discount level se profit ya loss ho raha hai?
